@@ -1,0 +1,19 @@
+{
+  "name": "sports-telegram-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Telegram bot for live sports scores, results, and news",
+  "dependencies": {
+    "axios": "^1.15.2",
+    "better-sqlite3": "^12.9.0",
+    "dotenv": "^17.4.2",
+    "rss-parser": "^3.13.0",
+    "telegraf": "^4.16.3"
+  }
+}

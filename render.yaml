@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: sports-telegram-bot
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: NODE_ENV
+        value: production
+    disk:
+      name: bot-data
+      mountPath: /app/data
+      sizeGB: 1
+    autoDeploy: true
